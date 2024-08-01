@@ -1,8 +1,8 @@
-# Add in utils
+- Add in utils
 
-# Setup pytests for everything
+- Setup pytests for everything
 
-# GitHub actions
+- GitHub actions
 
-# plot_netcdf.py as sample tool
+- plot_netcdf.py as sample tool
 
